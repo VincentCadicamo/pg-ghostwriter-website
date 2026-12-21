@@ -10,7 +10,11 @@ export const site = {
 
 export const navLinks = [
   { label: 'Home', href: '#home' },
+  { label: 'About', href: '#about' },
+  { label: 'How it works', href: '#how-it-works' },
   { label: 'Books', href: '#books' },
+  { label: 'Pricing', href: '#pricing' },
+  { label: 'FAQ', href: '#faq' },
   { label: 'Contact', href: '#contact' },
 ]
 
@@ -48,3 +52,16 @@ export const bookTypes = ['Memoir', 'Business / Leadership', 'Family history', '
 
 export const ctaLabel = 'Book a free consultation'
 
+// FAQ page. Placeholder text for now; replace each question and answer when ready.
+export const faqs = Array.from({ length: 8 }, () => ({
+  question: 'Lorem ipsum dolor sit amet?',
+  answer: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
+}))
+
+// Policy pages aren't built yet, so these links point back to the FAQ page for now.
+export const policies = [
+  { title: 'Privacy Policy', summary: 'Lorem ipsum dolor sit amet', href: '#faq' },
+  { title: 'Terms of Service', summary: 'Lorem ipsum dolor sit amet', href: '#faq' },
+  { title: 'Refund & Cancellation', summary: 'Lorem ipsum dolor sit amet', href: '#faq' },
+  { title: 'Confidentiality & NDA', summary: 'Lorem ipsum dolor sit amet', href: '#faq' },
+]
