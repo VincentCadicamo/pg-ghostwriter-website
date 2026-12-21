@@ -7,19 +7,22 @@ import FeaturedWorks from './Sections/FeaturedWorks'
 import Hero from './Sections/Hero'
 import HowItWorks from './Sections/HowItWorks'
 import Pricing from './Sections/Pricing'
+import { usePage } from './usePage'
 
 export default function App() {
+  const page = usePage()
+
   return (
     <>
-      <NavBar />
+      <NavBar page={page} />
       <main>
-        <Hero />
-        <About />
-        <HowItWorks />
-        <FeaturedWorks />
-        <Pricing />
-        <Faq />
-        <Contact />
+        {page === 'home' && <Hero />}
+        {page === 'about' && <About />}
+        {page === 'how-it-works' && <HowItWorks />}
+        {page === 'books' && <FeaturedWorks />}
+        {page === 'pricing' && <Pricing />}
+        {page === 'faq' && <Faq />}
+        {page === 'contact' && <Contact />}
       </main>
       <Footer />
     </>

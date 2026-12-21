@@ -1,7 +1,8 @@
 import { useState } from 'react'
 import { navLinks, site } from '../data/content'
+import type { Page } from '../usePage'
 
-export default function NavBar() {
+export default function NavBar({ page }: { page: Page }) {
   const [open, setOpen] = useState(false)
 
   return (
@@ -18,7 +19,14 @@ export default function NavBar() {
       </button>
       <nav id="nav-menu" className={`nav__menu${open ? ' nav__menu--open' : ''}`}>
         {navLinks.map((l) => (
-          <a key={l.href} href={l.href} onClick={() => setOpen(false)}>{l.label}</a>
+          <a
+            key={l.href}
+            href={l.href}
+            aria-current={l.href === `#${page}` ? 'page' : undefined}
+            onClick={() => setOpen(false)}
+          >
+            {l.label}
+          </a>
         ))}
       </nav>
     </header>
