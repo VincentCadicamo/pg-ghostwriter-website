@@ -1,0 +1,12 @@
+:root {
+  --text: #463F3A;
+  --accent-1: #8A817C;
+  --accent-2: #BCB8B1;
+  --bg: #F4F3EE;
+  --accent-3: #E0AFA0;
+  --font-heading: 'DM Serif Display', serif;
+  --font-body: 'Lora', serif;
+}
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--bg); color: var(--text); font: 16px/1.5 var(--font-body); }
+h1, h2, h3, button { font-family: var(--font-heading); }
