@@ -4,7 +4,7 @@
 export const site = {
   name: 'Paul Guzzo',
   tagline: 'TAG LINE',
-  email: 'hello@paulguzzo.com',
+  email: 'hello@paulguzzo.me',
   phone: '(555) 555-5555',
 }
 
